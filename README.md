@@ -6,7 +6,8 @@ Een open-source rekenblad (gemaakt in LibreOffice Calc) waarmee je op basis van 
 * [Download voor Microsoft Excel (.xlsx)](thuisaccu%20simulator%20obv%20zonnepanelen%20v1.xlsx)
 * [Download voor LibreOffice Calc (.ods)](thuisaccu%20simulator%20obv%20zonnepanelen%20v1.ods)
 
-
+<img width="225" height="189" alt="totalen" src="https://github.com/user-attachments/assets/9fdbe11a-3dde-4ef1-8d51-aac5f0e5289f" />
+<img width="797" height="625" alt="accu&#39;s" src="https://github.com/user-attachments/assets/0d85c958-6409-4acb-904b-32bbb348f9ae" />
 
 ## Wat doet deze simulator?
 * **Rekent op kwartierniveau:** Gebruikt jouw werkelijke verbruiks- en terugleverdata (bijv. uit een CSV-export van je energieleverancier of P1-meter).
