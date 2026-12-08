@@ -1,5 +1,9 @@
 # Thuisaccu Simulator (Kwartierbasis)
 
+### Direct downloaden
+* [Download voor Excel (.xlsx)](https://github.com)
+* [Download voor LibreOffice Calc (.ods)](https://github.com)
+
 Een open-source rekenblad (gemaakt in LibreOffice Calc) waarmee je op basis van je eigen kwartiermeterstanden kunt simuleren wat een thuisbatterij het afgelopen jaar ongeveer voor jou gedaan zou hebben.
 
 ## Wat doet deze simulator?
